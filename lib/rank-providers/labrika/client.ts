@@ -16,7 +16,7 @@ import {
  * checks are set up in Labrika itself; the API cannot change them.
  */
 
-const LABRIKA_API_BASE = "https://labrika.ru/public-api/v1";
+const LABRIKA_API_BASE = "https://api.labrika.ru/public-api/v1";
 
 /** The API pages lists by at most 100. */
 export const LABRIKA_PAGE_SIZE = 100;

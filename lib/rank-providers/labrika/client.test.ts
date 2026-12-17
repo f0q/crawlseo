@@ -33,7 +33,7 @@ describe("pagination", () => {
     const { fetch, urls } = answers(json(fixture("sites.json")), json(second));
     const sites = await client(fetch).listSites();
     expect(sites).toHaveLength(2);
-    expect(urls[0]).toBe("https://labrika.ru/public-api/v1/serp/sites?limit=100&offset=0");
+    expect(urls[0]).toBe("https://api.labrika.ru/public-api/v1/serp/sites?limit=100&offset=0");
     expect(urls[1]).toContain("offset=2");
   });
 
